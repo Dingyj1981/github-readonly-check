@@ -11,6 +11,10 @@
 - CI 测试矩阵调整为 Python 3.10、3.12、3.13，移除 `ubuntu-latest`（Ubuntu 26.04）无法通过 `actions/setup-python` 安装的 Python 3.8/3.9；最低支持版本相应调整为 3.10。
 - 两个工作流中的 `actions/checkout` 升级到 v5、`actions/setup-python` 升级到 v6（Node.js 24 运行时）。
 
+### 仓库
+
+- 完善仓库元数据：添加项目描述与 topics（`github`、`github-api`、`python`、`cli`、`readonly`、`devtools`、`connectivity-check`、`zero-dependencies`），关闭 Wiki / Projects / Discussions。
+
 ## [1.0.0] - 2026-12-20
 
 ### 新增
