@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/ci.yml/badge.svg)](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/ci.yml)
 [![Read-Only Check](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/readonly-check.yml/badge.svg)](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/readonly-check.yml)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > 一条命令验证 GitHub 只读链路是否可用——只发 `GET`，绝不修改你的仓库。
@@ -73,7 +73,7 @@ GET /repos/{owner}/{repo}/pulls?state=all&per_page=2
 
 ## 环境要求
 
-- Python **3.9 及以上**（开发与测试使用 Python 3.13）
+- Python **3.10 及以上**（开发与测试使用 Python 3.13）
 - 可访问 `https://api.github.com` 的网络
 - 无需安装任何第三方包
 
@@ -243,7 +243,7 @@ fi
 
 | 工作流 | 文件 | 触发条件 | 作用 |
 | --- | --- | --- | --- |
-| `CI` | `.github/workflows/ci.yml` | `push` / `pull_request` 到 `main` | 在 Python 3.9、3.10、3.12、3.13 上执行语法检查与单元测试 |
+| `CI` | `.github/workflows/ci.yml` | `push` / `pull_request` 到 `main` | 在 Python 3.10、3.12、3.13 上执行语法检查与单元测试 |
 | `Read-Only Check` | `.github/workflows/readonly-check.yml` | 每天 `00:00 UTC`（北京时间 08:00）、手动触发、脚本变更时 | 以匿名方式跑一遍只读检查，确认 GitHub API 可达 |
 
 手动触发 `Read-Only Check` 时，可以在 `repo` 输入框填写 `owner/repo` 指定要检查的仓库（留空则检查默认仓库）。

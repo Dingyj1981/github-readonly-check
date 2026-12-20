@@ -8,7 +8,8 @@
 
 ### 变更
 
-- CI 测试矩阵改为 Python 3.9、3.10、3.12、3.13，移除已达生命周期的 Python 3.8（`actions/setup-python` 在 `ubuntu-latest` 上无法安装 3.8）；最低支持版本同步调整为 3.9。
+- CI 测试矩阵调整为 Python 3.10、3.12、3.13，移除 `ubuntu-latest`（Ubuntu 26.04）无法通过 `actions/setup-python` 安装的 Python 3.8/3.9；最低支持版本相应调整为 3.10。
+- 两个工作流中的 `actions/checkout` 升级到 v5、`actions/setup-python` 升级到 v6（Node.js 24 运行时）。
 
 ## [1.0.0] - 2026-12-20
 
