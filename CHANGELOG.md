@@ -13,7 +13,7 @@
 
 ### 仓库
 
-- 完善仓库元数据：添加项目描述与 topics（`github`、`github-api`、`python`、`cli`、`readonly`、`devtools`、`connectivity-check`、`zero-dependencies`），关闭 Wiki / Projects / Discussions。
+- 完善仓库元数据：添加项目描述与 topics（`github`、`github-api`、`python`、`cli`、`readonly`、`devtools`、`connectivity-check`、`zero-dependencies`），关闭 Wiki / Projects / Discussions；创建 `v1.0.0` 标签与 Release，并在 README 增加 Release 徽章。
 
 ## [1.0.0] - 2026-12-20
 

@@ -3,6 +3,7 @@
 [![CI](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/ci.yml/badge.svg)](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/ci.yml)
 [![Read-Only Check](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/readonly-check.yml/badge.svg)](https://github.com/Dingyj1981/github-readonly-check/actions/workflows/readonly-check.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![Release](https://img.shields.io/github/v/release/Dingyj1981/github-readonly-check?label=release)](https://github.com/Dingyj1981/github-readonly-check/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > 一条命令验证 GitHub 只读链路是否可用——只发 `GET`，绝不修改你的仓库。
