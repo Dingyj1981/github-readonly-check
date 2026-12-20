@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### 变更
+
+- CI 测试矩阵改为 Python 3.9、3.10、3.12、3.13，移除已达生命周期的 Python 3.8（`actions/setup-python` 在 `ubuntu-latest` 上无法安装 3.8）；最低支持版本同步调整为 3.9。
+
 ## [1.0.0] - 2026-12-20
 
 ### 新增
